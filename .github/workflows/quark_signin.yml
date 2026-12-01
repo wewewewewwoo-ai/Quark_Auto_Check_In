@@ -2,8 +2,8 @@ name: 夸克网盘每日签到
 
 on:
   schedule:
-    - cron: "0 1 * * *" # 北京时间 09:00
-    - cron: "0 5 * * *" # 北京时间 13:00，失败兜底
+    - cron: "19 23 * * *" # 北京时间 07:19
+    - cron: "43 0 * * *"  # 北京时间 08:43，失败兜底
   workflow_dispatch:
 
 permissions:
